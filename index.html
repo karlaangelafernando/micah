@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Valentine Letter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- 🎵 Background Music -->
+  <audio
+    id="bg-music"
+    src="natsume.mp3"
+    autoplay
+    loop
+    muted
+    playsinline
+    preload="auto"
+  ></audio>
+
+  <!-- Envelope Screen -->
+  <div id="envelope-container">
+    <img src="nyankyoright.gif" alt="Envelope" id="envelope" />
+    <p>💌 Letter for You 💌</p>
+  </div>
+
+  <!-- Letter Screen -->
+  <div id="letter-container">
+    <div class="letter-window">
+
+      <h1 id="letter-title">Will you be my Valentine?</h1>
+
+      <img src="heart.gif" alt="Heart" class="cat" id="letter-cat" />
+
+      <div class="buttons" id="letter-buttons">
+        <img src="Yes.png" class="btn yes-btn" alt="Yes" />
+
+        <div class="no-wrapper">
+          <img src="No.png" class="btn no-btn" alt="No" />
+        </div>
+      </div>
+
+      <!-- YES result -->
+      <div id="final-content" style="display: none;">
+        <img src="ultramanheart.gif" alt="Ultraman heart" class="final-img" />
+      </div>
+
+      <!-- NO result -->
+      <div id="no-result" style="display: none;">
+        <img src="nyankono.gif" alt="No clicked" class="final-img" />
+      </div>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
